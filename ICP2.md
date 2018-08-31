@@ -1,7 +1,7 @@
 # **WELCOME TO  WEATHER APPLICATION**
 
 ## NAME: PRANITHA SAROJ KARUMANCHI
-## CLASS ID: 24, ## **TEAM** : 18
+## CLASS ID: 24, TEAM: 18
 
 ## **CODE**: [source code](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/tree/master/source%20code)
 
