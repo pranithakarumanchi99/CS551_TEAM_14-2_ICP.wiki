@@ -16,7 +16,7 @@
 * Usage of json concepts
 
 ## **INPUTS**
-* Iputs are taken from user through user interface such as state code, city name
+* Inputs are taken from user through user interface such as state code, city name
 
 ## **CODE SNIPPETS**
   ### **Index.html**
@@ -28,7 +28,7 @@
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/documentation/index.JPG)
 
  ## **WEATHER.JS**
-* AngularJS provides for us in order o share  data between our view model and our view using the special object called 
+* AngularJS provides for us in order to share  data between our view model and our view using the special object called 
   $scope
 * Here we used API key to call the wunderground.com and get the values that is hourly weather forecast of the user given 
   sate and city.
