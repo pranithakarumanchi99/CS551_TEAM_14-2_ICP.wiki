@@ -42,7 +42,7 @@ The other output of this application is to get the speech about what we have ent
 
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f51.JPG)
 
-https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f6.JPG
+![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f6.JPG)
 
 
 
