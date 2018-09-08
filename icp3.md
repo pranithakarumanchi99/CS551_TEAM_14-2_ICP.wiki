@@ -10,7 +10,7 @@ The main objective of this application is to know the calories and weight of the
 
 Inputs are taken from the user that is any food item entered.
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f1.JPG)
+![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/ff1.JPG)
 
 ## **Code Snippets**
 
@@ -38,9 +38,9 @@ Inputs are taken from the user that is any food item entered.
 The output of this application is to show what are the calories and weight of the entered food item.
 The other output of this application is to get the speech about what we have entered.
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f5.JPG)
+![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/ff2.JPG)
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f51.JPG)
+![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/ff3.JPG)
 
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM_14-2_ICP/blob/master/icp3/documentation/f6.JPG)
 
