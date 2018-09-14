@@ -56,5 +56,7 @@ It is used to perform improved layouts and also used to reduce the nested views.
 
 ## **Intent**
 It has two intent one is Explicit intent and Implicit intent
-Explicit Intent: It is communication between two activities inside the same application
+
+Explicit Intent: It is communication between two activities inside the same application.
+
 Implicit Intent: It is communication between two activities between different application. 
