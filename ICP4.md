@@ -39,4 +39,23 @@ Here in this, we convert the text from one language to another language. We used
 
 ## **VIDEO**:[VIDEO LINK](https://youtu.be/rhvuPgLHOlU)
 
+## **Linear layout**
+Linear layout is to specify the layout direction using the attribute android: orientation. It has two types of layouts one is vertical and another horizontal.
 
+
+## **Frame Layout**
+To display a single item in an activity we use frame layout. We also use this to avoid overlapping when displayed on different screens.
+
+
+## **Relative layout**
+To define the position of the element relative to other elements which are basically sibling and child elements in that activity.
+
+
+## **Constraint Layout**
+It is used to perform improved layouts and also used to reduce the nested views. It is basically treated or functioned as relative layout.
+
+## **Intent**
+It has two intent one is Explicit intent and Implicit intent
+
+### **Explicit Intent**: It is communication between two activities inside the same application
+## **Implicit Intent**: It is communication between two activities between different application. 
