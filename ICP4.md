@@ -59,4 +59,9 @@ It has two intent one is Explicit intent and Implicit intent
 
 Explicit Intent: It is communication between two activities inside the same application.
 
-Implicit Intent: It is communication between two activities between different application. 
+Implicit Intent: It is communication between two activities between different application.
+
+## **Android Starting Point**
+
+Android app's does not have the main Function() whereas it starts
+ 
