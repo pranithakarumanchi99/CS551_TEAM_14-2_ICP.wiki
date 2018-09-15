@@ -63,5 +63,5 @@ Implicit Intent: It is communication between two activities between different ap
 
 ## **Android Starting Point**
 
-Android app's does not have the main Function() whereas it starts
+Android app's does not have the main Function() whereas it starts from the manifest file. Basically the android looks for the Launcher to the start the execution of the application from its oncreate method.
  
